@@ -38,9 +38,9 @@ rect = Rectangle(5,3)
 rect.show()
 ```
 ## Output
-```
+
 <img width="441" height="170" alt="image" src="https://github.com/user-attachments/assets/ba0cefd4-4697-4f67-9e73-f78b16f27de9" />
-```
+
 
 
 ## Result
