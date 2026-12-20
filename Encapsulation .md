@@ -38,10 +38,6 @@ rect = Rectangle(5,3)
 rect.show()
 ```
 ## Output
-```
 <img width="441" height="170" alt="image" src="https://github.com/user-attachments/assets/ff37500f-2450-4453-8aba-981ea86f3a1f" />
-
-```
-
 ## Result
 Successfully verified
